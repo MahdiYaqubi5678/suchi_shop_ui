@@ -37,6 +37,14 @@ class Shop extends ChangeNotifier{
       rating: "4.9",
     ),
 
+    // salmon eggs
+    Food(
+      name: "Salmon Eggs", 
+      price: "62.10", 
+      imagePath: "lib/images/salmon_eggs.png",
+      rating: "5.0",
+    ),
+
 
 
 

@@ -1,3 +1,6 @@
+// Made By Mahdi Yaqubi at 21.Dec.2026
+
+
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:suchi_shop_ui/model/shop.dart';

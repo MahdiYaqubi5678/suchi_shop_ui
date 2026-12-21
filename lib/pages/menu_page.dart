@@ -167,57 +167,60 @@ class _MenuPageState extends State<MenuPage> {
           SizedBox(height: 20,),
 
           // popular foods
-          Container(
-            decoration: BoxDecoration(
-              color: Colors.grey.shade100,
-              borderRadius: BorderRadius.circular(20),
-            ),
-            margin: EdgeInsets.only(left: 25, right: 25, bottom: 25,),
-            padding: EdgeInsets.all(20),
-            child: Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: [
-                Row(
-                  children: [
-                    // image
-                    Image.asset(
-                      'lib/images/salmon_eggs.png',
-                      height: 60,
-                    ),
-                    SizedBox(width: 20,),
-
-                    // column
-                    Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        // name
-                        Text(
-                          "Salmon Eggs",
-                          style: GoogleFonts.dmSerifDisplay(
-                            fontSize: 18,
+          GestureDetector(
+            onTap: () => navigateToFoodDetails(4),
+            child: Container(
+              decoration: BoxDecoration(
+                color: Colors.grey.shade100,
+                borderRadius: BorderRadius.circular(20),
+              ),
+              margin: EdgeInsets.only(left: 25, right: 25, bottom: 25,),
+              padding: EdgeInsets.all(20),
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  Row(
+                    children: [
+                      // image
+                      Image.asset(
+                        'lib/images/salmon_eggs.png',
+                        height: 60,
+                      ),
+                      SizedBox(width: 20,),
+            
+                      // column
+                      Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          // name
+                          Text(
+                            "Salmon Eggs",
+                            style: GoogleFonts.dmSerifDisplay(
+                              fontSize: 18,
+                            ),
                           ),
-                        ),
-                        SizedBox(height: 10,),
-
-                        // price
-                        Text(
-                          "\$21.00",
-                          style: TextStyle(
-                            color: Colors.grey
+                          SizedBox(height: 10,),
+            
+                          // price
+                          Text(
+                            "\$21.00",
+                            style: TextStyle(
+                              color: Colors.grey
+                            ),
                           ),
-                        ),
-                      ],
-                    ),
-                  ],
-                ),
-
-                // heart
-                Icon(
-                  Icons.favorite_border_outlined,
-                  color: Colors.grey,
-                  size: 28,
-                ),
-              ],
+                        ],
+                      ),
+                    ],
+                  ),
+            
+                  // heart
+                  Icon(
+                    Icons.favorite_border_outlined,
+                    color: Colors.grey,
+                    size: 28,
+                  ),
+                ],
+              ),
             ),
           ),
         ],
