@@ -125,7 +125,7 @@ class _MenuPageState extends State<MenuPage> {
                 ),
                 focusedBorder: OutlineInputBorder(
                   borderSide: BorderSide(
-                    color: Colors.white,
+                    color: Colors.grey.shade600,
                   ),
                   borderRadius: BorderRadius.circular(12)
                 ),
@@ -217,8 +217,8 @@ class _MenuPageState extends State<MenuPage> {
             
                   // heart
                   Icon(
-                    Icons.favorite_border_outlined,
-                    color: Colors.grey,
+                    Icons.favorite,
+                    color: const Color.fromARGB(255, 255, 0, 0),
                     size: 28,
                   ),
                 ],
