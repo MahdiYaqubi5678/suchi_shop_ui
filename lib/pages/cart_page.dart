@@ -8,7 +8,6 @@ import 'package:suchi_shop_ui/theme/color.dart';
 class CartPage extends StatelessWidget {
   const CartPage({super.key});
 
-
   // remove from cart
   void removeFromCart(Food food, BuildContext context) {
     // get access to shop
@@ -26,10 +25,8 @@ class CartPage extends StatelessWidget {
         appBar: AppBar(
           backgroundColor: Colors.transparent,
           elevation: 0,
-          foregroundColor: Colors.grey.shade900,
-          title: Center(
-            child: Text("My Cart"),
-          ),
+          foregroundColor: Colors.white,
+          title: Center(child: Text("My Cart")),
         ),
 
         body: Column(
@@ -40,13 +37,13 @@ class CartPage extends StatelessWidget {
                 itemBuilder: (context, index) {
                   // get food from cart
                   final Food food = value.cart[index];
-              
+
                   // get food name
                   final String foodName = food.name;
-              
+
                   // get food price
                   final String foodPrice = food.price;
-              
+
                   // return list tile
                   return Container(
                     decoration: BoxDecoration(
@@ -59,21 +56,16 @@ class CartPage extends StatelessWidget {
                         foodName,
                         style: TextStyle(
                           fontWeight: FontWeight.bold,
-                          color: Colors.white
+                          color: Colors.white,
                         ),
                       ),
                       subtitle: Text(
-                        "\$"+foodPrice,
-                        style: TextStyle(
-                          color: Colors.grey.shade200,
-                        ),
+                        "\$" + foodPrice,
+                        style: TextStyle(color: Colors.grey.shade200),
                       ),
                       trailing: IconButton(
-                        onPressed: () => removeFromCart(food, context), 
-                        icon: Icon(
-                          Icons.delete,
-                          color: Colors.grey.shade300,
-                        ),
+                        onPressed: () => removeFromCart(food, context),
+                        icon: Icon(Icons.delete, color: Colors.grey.shade300),
                       ),
                     ),
                   );
@@ -81,13 +73,9 @@ class CartPage extends StatelessWidget {
               ),
             ),
 
-
-             Padding(
+            Padding(
               padding: const EdgeInsets.all(25.0),
-              child: MyButton(
-                text: "Pay Now", 
-                onTap: () {},
-              ),
+              child: MyButton(text: "Pay Now", onTap: () {}),
             ),
           ],
         ),
