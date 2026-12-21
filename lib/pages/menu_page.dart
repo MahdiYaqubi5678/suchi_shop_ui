@@ -3,7 +3,6 @@ import 'package:google_fonts/google_fonts.dart';
 import 'package:provider/provider.dart';
 import 'package:suchi_shop_ui/components/button.dart';
 import 'package:suchi_shop_ui/components/food_tile.dart';
-import 'package:suchi_shop_ui/model/food.dart';
 import 'package:suchi_shop_ui/model/shop.dart';
 import 'package:suchi_shop_ui/pages/food_details_page.dart';
 import 'package:suchi_shop_ui/theme/color.dart';
@@ -47,7 +46,10 @@ class _MenuPageState extends State<MenuPage> {
         foregroundColor: Colors.grey.shade900,
         elevation: 0,
         backgroundColor: Colors.transparent,
-        leading: Icon(Icons.menu,),
+        leading: IconButton(
+          onPressed: () => Navigator.pop(context), 
+          icon: Icon(Icons.logout),
+        ),
         title: Center(
           child: Text(
             "Tokyo",
