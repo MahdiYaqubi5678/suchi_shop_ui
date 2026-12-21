@@ -26,6 +26,7 @@ class CartPage extends StatelessWidget {
         appBar: AppBar(
           backgroundColor: primaryColor,
           elevation: 0,
+          foregroundColor: Colors.grey.shade100,
           title: Center(
             child: Text("My Cart"),
           ),
@@ -62,7 +63,7 @@ class CartPage extends StatelessWidget {
                         ),
                       ),
                       subtitle: Text(
-                        foodPrice,
+                        "\$"+foodPrice,
                         style: TextStyle(
                           color: Colors.grey.shade200,
                         ),

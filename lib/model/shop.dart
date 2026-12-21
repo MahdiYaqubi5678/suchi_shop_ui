@@ -20,6 +20,26 @@ class Shop extends ChangeNotifier{
       imagePath: "lib/images/tuna.png",
       rating: "4.2",
     ),
+
+    // big tuna
+    Food(
+      name: "Big Tuna", 
+      price: "35.80", 
+      imagePath: "lib/images/big_tuna.png",
+      rating: "4.5",
+    ),
+
+    // tuna and suchi
+    Food(
+      name: "Tuna and Suchi", 
+      price: "42.60", 
+      imagePath: "lib/images/sushi_with_tuna.png",
+      rating: "4.9",
+    ),
+
+
+
+
   ];
 
   // customer cart
