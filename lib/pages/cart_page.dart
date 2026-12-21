@@ -24,9 +24,9 @@ class CartPage extends StatelessWidget {
       builder: (context, value, child) => Scaffold(
         backgroundColor: primaryColor,
         appBar: AppBar(
-          backgroundColor: primaryColor,
+          backgroundColor: Colors.transparent,
           elevation: 0,
-          foregroundColor: Colors.grey.shade100,
+          foregroundColor: Colors.grey.shade900,
           title: Center(
             child: Text("My Cart"),
           ),
